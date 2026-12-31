@@ -1,5 +1,5 @@
 <div class="document_title">By-Laws</div>
-<div class="document_revision">September 3rd, 2026</div>
+<div class="document_revision">January 7th, 2027</div>
 
 # Articles and Regulations Taking Precedence
 ## University of Washington Policies
@@ -10,6 +10,9 @@ The three governing documents of the WYC are the Constitution, the By-Laws, and 
 
 # Officers
 This Article provides details for the duties and powers of the Officers. The procedures for their election and removal from office are included in the Constitution.
+
+## Co-Held Roles
+When an Officer or Position Holder role is held by co-holders, each has the full duties and powers of that role, with equal authority. A singular reference to the role permits any current holder to act individually. A collective reference to its co-holders (“Co-Commodores”) requires all current holders to agree.
 
 ## Officer Duties
 ### Co-Commodores
@@ -112,10 +115,9 @@ Position Holders are exempt from paying membership dues if the Member acts in th
 
 ### Head Fleet Captain
 1. Responsible for scheduling, planning, and coordinating regular Club work parties, whether or not they are able to attend all such work parties.
-2. Ensures that there is a responsible Member (e.g., Officer, Fleet Captain, or Chief) in charge of all work parties.
-3. In charge of the preparations for work parties (e.g., determining the major tasks and necessary supplies for the work party).
-4. Oversees the activity of the other Fleet Captains, communicates repair needs to the entire Club, and teaches boat maintenance and repair skills when possible.
-5. Is responsible for the Club’s Garage Bay (repair shop), including coordinating with the Quartermaster to keep it stocked and making sure it is clean.
+2. Oversees the activity of the other Fleet Captains, communicates repair needs to the entire Club, and teaches boat maintenance and repair skills when possible.
+3. Is responsible for the Club’s Garage Bay (repair shop), including coordinating with the Quartermaster to keep it stocked and making sure it is clean.
+4. Each spring, coordinate a review of every Club boat to decide whether to retain, repair, or sell it. Each fall, assess potential boat acquisitions.
 
 ### Fleet Captains
 There shall be one Fleet Captain for each Fleet of vessels and one Sail Fleet Captain. The Fleet Captains shall be responsible for overseeing and/or leading the repair and maintenance of boats and equipment within their specific Fleet.
@@ -172,7 +174,7 @@ Instructors are Members with Ratings who teach organized sailing classes, mostly
 
 ### Duties and Privileges
 1. Instructors may check out Members for vessels in which the Members are not rated within the defined scope of the class that is being taught.
-2. Instructors may only give Ratings Tests to students in their own classes. After a class has concluded, with the approval of the Vice Commodore, Instructors may continue to supervise the sailing of their former students for the remainder of the quarter, with the goal of allowing the student to earn the Rating designated by the class that they took.
+2. Instructors may give Ratings Tests to students in their own classes. Instructors may also give Dinghy Novice and Windsurf Novice Ratings Tests to any Member for any fleet in which they have taught a class.
 3. During classes, Instructors should supervise the performance of instructional duties by Assistant Instructors, and they may allow the Assistant Instructor to practice driving a rescue Whaler on which they are aboard when this can be done safely (provided that the Member holds a Boater Education Card).
 4. Windsurf instructors (including intermediate co-instructors) may conduct supervised sailings and host socials at Sail Sand Point.
 

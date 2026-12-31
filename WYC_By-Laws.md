@@ -174,7 +174,7 @@ Instructors are Members with Ratings who teach organized sailing classes, mostly
 
 ### Duties and Privileges
 1. Instructors may check out Members for vessels in which the Members are not rated within the defined scope of the class that is being taught.
-2. Instructors may only give Ratings Tests to students in their own classes. After a class has concluded, with the approval of the Vice Commodore, Instructors may continue to supervise the sailing of their former students for the remainder of the quarter, with the goal of allowing the student to earn the Rating designated by the class that they took.
+2. Instructors may give Ratings Tests to students in their own classes. Instructors may also give Dinghy Novice and Windsurf Novice Ratings Tests to any Member for any fleet in which they have taught a class.
 3. During classes, Instructors should supervise the performance of instructional duties by Assistant Instructors, and they may allow the Assistant Instructor to practice driving a rescue Whaler on which they are aboard when this can be done safely (provided that the Member holds a Boater Education Card).
 4. Windsurf instructors (including intermediate co-instructors) may conduct supervised sailings and host socials at Sail Sand Point.
 
